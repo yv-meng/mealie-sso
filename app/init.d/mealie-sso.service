@@ -1,0 +1,22 @@
+[Unit]
+Description=Mealie Recipe Hub
+After=network.target
+
+[Service]
+Type=simple
+User=mealie-sso
+Group=mealie-sso
+ExecStart=/usr/local/mealie-sso/bin/mealie-sso
+Environment=DATA_DIR=/usr/local/mealie-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/mealie-sso/data /usr/local/mealie-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
