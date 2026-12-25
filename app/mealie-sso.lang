@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: Mealie 的 TOS 认证网关、访问审计与 webhook 事件入口；把食谱/餐单/购物清单/用户/群组/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: Mealie 的 TOS 认证网关、访问审计与 webhook 事件入口；把食谱/餐单/购物清单/用户/群组/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: Mealie 的 TOS 认证网关、访问审计与 webhook 事件入口；把食谱/餐单/购物清单/用户/群组/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: Mealie 的 TOS 认证网关、访问审计与 webhook 事件入口；把食谱/餐单/购物清单/用户/群组/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Mealie Recipe Hub"
+auth = "Awa"
+descript = "Mealie Recipe Hub: TOS-authenticated gateway, access audit and webhook event bridge for Mealie. Normalizes recipe, meal plan, shopping list, user, group and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/mealie-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
