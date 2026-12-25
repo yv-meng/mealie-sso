@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/mealie-sso/bin/gateway_server.py --app mealie-sso --adapter mealie
