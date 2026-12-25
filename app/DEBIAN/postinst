@@ -1,0 +1,28 @@
+#!/bin/sh
+set -e
+APP_ID=mealie-sso
+APP_DIR=/usr/local/$APP_ID
+# D18: platform clean install does not provision the service group/user; create them here
+if ! getent group mealie-sso >/dev/null 2>&1; then
+  groupadd --system mealie-sso 2>/dev/null || true
+fi
+if ! id -u mealie-sso >/dev/null 2>&1; then
+  useradd --system --gid mealie-sso --home-dir /usr/local/mealie-sso --shell /usr/sbin/nologin mealie-sso 2>/dev/null || true
+fi
+mkdir -p "$APP_DIR/data" "$APP_DIR/logs" /var/api 2>/dev/null || true
+chown -R $APP_ID:$APP_ID "$APP_DIR" /var/api 2>/dev/null || true
+chmod 750 "$APP_DIR/data" "$APP_DIR/logs" 2>/dev/null || true
+if [ -f "$APP_DIR/webui.bz2" ]; then
+  (cd "$APP_DIR" && tar -xjf webui.bz2 2>/dev/null) || true
+fi
+case "$1" in
+  configure)
+    if command -v systemctl >/dev/null 2>&1; then
+      systemctl daemon-reload 2>/dev/null || true
+      systemctl enable "$APP_ID.service" 2>/dev/null || true
+      systemctl start "$APP_ID.service" 2>/dev/null || true
+    fi
+    ;;
+  *) ;;
+esac
+exit 0
